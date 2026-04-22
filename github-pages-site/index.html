@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snowflake AI Portfolio</title>
+  <style>
+    :root {
+      --ink: #0f172a;
+      --muted: #334155;
+      --teal: #0f766e;
+      --teal-dark: #134e4a;
+      --lime: #84cc16;
+      --sand: #fff7ed;
+      --card: rgba(255, 255, 255, 0.82);
+      --border: rgba(15, 118, 110, 0.18);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 15% 20%, rgba(132, 204, 22, 0.20), transparent 24%),
+        radial-gradient(circle at 85% 10%, rgba(15, 118, 110, 0.18), transparent 18%),
+        linear-gradient(180deg, #f8fafc 0%, #ecfeff 48%, #fff7ed 100%);
+    }
+
+    .wrap {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 72px 0 32px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.3fr 0.9fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .panel {
+      background: var(--card);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
+      padding: 28px;
+    }
+
+    .eyebrow {
+      color: var(--teal);
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    h1 {
+      font-size: clamp(40px, 7vw, 68px);
+      line-height: 0.95;
+      margin: 14px 0 18px;
+    }
+
+    p {
+      color: var(--muted);
+      line-height: 1.75;
+      font-size: 17px;
+    }
+
+    .tags span {
+      display: inline-block;
+      margin: 6px 8px 0 0;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: #ecfeff;
+      color: var(--teal-dark);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 26px;
+    }
+
+    .stat {
+      padding: 18px;
+      border-radius: 22px;
+      background: #0f172a;
+      color: white;
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 32px;
+      margin-bottom: 6px;
+    }
+
+    .visual {
+      min-height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .mini-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .mini-card {
+      padding: 16px;
+      border-radius: 20px;
+      background: linear-gradient(180deg, rgba(15, 118, 110, 0.08), rgba(255,255,255,0.9));
+      border: 1px solid var(--border);
+      min-height: 130px;
+    }
+
+    section {
+      padding: 20px 0 40px;
+    }
+
+    .section-title {
+      font-size: 28px;
+      margin-bottom: 16px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .cards .panel h3 {
+      margin-top: 0;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      padding: 24px 0 60px;
+      color: var(--muted);
+    }
+
+    a.button {
+      display: inline-block;
+      margin-top: 18px;
+      text-decoration: none;
+      background: var(--teal);
+      color: white;
+      padding: 14px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+
+    @media (max-width: 900px) {
+      .hero, .cards, .stats {
+        grid-template-columns: 1fr;
+      }
+      header {
+        padding-top: 36px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="hero">
+        <div class="panel">
+          <div class="eyebrow">GitHub Pages with Snowflake</div>
+          <h1>Snowflake AI Portfolio</h1>
+          <p>
+            A public-facing showcase for a Snowflake project that blends analytics engineering,
+            AI-assisted analysis, governance, and executive storytelling. The full repository
+            includes a multi-page Streamlit app, modular SQL assets, and reproducible sample data.
+          </p>
+          <div class="tags">
+            <span>Snowflake</span>
+            <span>Streamlit</span>
+            <span>Cortex</span>
+            <span>Governance</span>
+            <span>Portfolio Project</span>
+          </div>
+          <div class="stats">
+            <div class="stat"><strong>4</strong>Interactive app pages</div>
+            <div class="stat"><strong>8</strong>Snowflake SQL modules</div>
+            <div class="stat"><strong>12 min</strong>Demo-friendly walkthrough</div>
+          </div>
+        </div>
+        <div class="panel visual">
+          <div>
+            <div class="eyebrow">What’s Inside</div>
+            <p>
+              The app demonstrates KPI reporting, natural-language AI analysis, data quality monitoring,
+              and admin security controls. The codebase is organized to feel clean in interviews and easy
+              to extend into a real demo environment.
+            </p>
+          </div>
+          <div class="mini-grid">
+            <div class="mini-card"><strong>KPI Dashboard</strong><p>Executive metrics and trend views.</p></div>
+            <div class="mini-card"><strong>AI Analyst</strong><p>Cortex-style prompt and response UX.</p></div>
+            <div class="mini-card"><strong>Data Quality</strong><p>Checks, freshness, and observability.</p></div>
+            <div class="mini-card"><strong>Admin Security</strong><p>Masking, role design, monitoring.</p></div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <div class="section-title">Why This Project Works</div>
+      <div class="cards">
+        <div class="panel">
+          <h3>Business-First</h3>
+          <p>The story starts with outcomes and KPIs, which makes the project usable in recruiter screens and stakeholder demos.</p>
+        </div>
+        <div class="panel">
+          <h3>Technically Grounded</h3>
+          <p>SQL assets cover the realistic path from ingestion to marts, governance, Cortex patterns, and monitoring.</p>
+        </div>
+        <div class="panel">
+          <h3>Demo Ready</h3>
+          <p>Synthetic data and simulated responses keep the project portable even without a live Snowflake account.</p>
+        </div>
+        <div class="panel">
+          <h3>Easy To Extend</h3>
+          <p>The repo structure supports future additions like dbt, CI, screenshots, or a real Snowflake connector.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      Explore the repository locally to run the Streamlit app and review the Snowflake SQL workflow.
+      <br />
+      <a class="button" href="../README.md">Open Project Readme</a>
+    </footer>
+  </div>
+</body>
+</html>
